@@ -14,6 +14,10 @@
 
 一个简单易用的、可离线的将文件转化为 `data:` 形式的网页工具。
 
+### [Tuack-Style-Table-SVG-Maker](/Tuack-Style-Table-SVG-Maker/)
+
+Tuack 风格表格 svg 制造器。
+
 ### [Unlock Music](/unlock-music)
 
 解锁各大平台歌曲的加密保护。
